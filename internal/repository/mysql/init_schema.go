@@ -1,9 +1,9 @@
 package mysql
 
 import (
+	"gin_scaffold/internal/database"
 	"io/ioutil"
 	"path/filepath"
-	"salesaiagent/internal/database"
 	"strings"
 
 	"github.com/jmoiron/sqlx"
