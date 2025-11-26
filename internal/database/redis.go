@@ -2,7 +2,7 @@ package database
 
 import (
 	"fmt"
-	"salesaiagent/internal/config"
+	"gin_scaffold/internal/config"
 
 	"github.com/go-redis/redis"
 )

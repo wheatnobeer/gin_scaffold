@@ -2,7 +2,7 @@ package database
 
 import (
 	"fmt"
-	"salesaiagent/internal/config"
+	"gin_scaffold/internal/config"
 
 	"go.uber.org/zap"
 
