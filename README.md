@@ -48,7 +48,7 @@ go build -o salesaiagent cmd/server/main.go
 ## 项目结构
 
 ```
-SalesAIAgent/
+GinScaffold/
 ├── cmd/                          # 应用程序入口
 │   ├── server/                   # API 服务器
 │   ├── initdb/                   # 数据库初始化工具
@@ -115,16 +115,3 @@ SalesAIAgent/
 
 ## 数据库
 
-系统使用 MySQL 作为主数据库，包含 11 张核心表：
-
-- **customer** - 客户信息
-- **scene** - 销售场景
-- **scoring_dimension** - 评分维度
-- **sop_template** - SOP 模板
-- **call_record** - 通话记录
-- **asr_result** - ASR 转写结果
-- **nlp_result** - NLP 分析结果
-- **task** - 通话分析任务
-- **aggregation_result** - 聚合分析结果
-- **system_config** - 系统配置
-- **call_score** - 通话评分
