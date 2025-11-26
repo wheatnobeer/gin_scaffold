@@ -1,0 +1,27 @@
+{
+    "swagger": "2.0",
+    "info": {
+        "description": "AI赋能后端API",
+        "title": "Gi",
+        "termsOfService": "http://swagger.io/terms/",
+        "contact": {
+            "name": "陈望龙",
+            "url": "https://www.yiwang.info/",
+            "email": "null"
+        },
+        "license": {
+            "name": "Apache 2.0",
+            "url": "http://www.apache.org/licenses/LICENSE-2.0.html"
+        },
+        "version": "v0.1.0"
+    },
+    "host": "125.122.32.117:8081",
+    "paths": {},
+    "securityDefinitions": {
+        "ApiKeyAuth": {
+            "type": "apiKey",
+            "name": "Authorization",
+            "in": "header"
+        }
+    }
+}
